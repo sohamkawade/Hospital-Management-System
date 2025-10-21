@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login - Hospital Management System</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Inter", "Segoe UI", Roboto, Arial, sans-serif;
+      background: linear-gradient(to bottom right, #f9fafb, #eef2f7);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 20px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+      padding: 48px 40px;
+      width: 100%;
+      max-width: 420px;
+      text-align: center;
+      border: 1px solid #e5e7eb;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    h1 {
+      font-size: 26px;
+      font-weight: 700;
+      color: #1f2937;
+      margin-bottom: 8px;
+    }
+
+    p {
+      color: #6b7280;
+      font-size: 15px;
+      margin-bottom: 28px;
+    }
+
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      padding: 14px;
+      border-radius: 10px;
+      border: 2px solid transparent;
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 15px;
+      transition: all 0.25s ease;
+      margin-bottom: 14px;
+    }
+
+    .btn.google {
+      color: #ea4335;
+      border-color: #ea4335;
+    }
+    .btn.google:hover {
+      background: #ea4335;
+      color: white;
+      transform: translateY(-2px);
+    }
+
+    .btn.github {
+      color: #24292e;
+      border-color: #24292e;
+    }
+    .btn.github:hover {
+      background: #24292e;
+      color: white;
+      transform: translateY(-2px);
+    }
+
+    .btn.twitter {
+      color: #1da1f2;
+      border-color: #1da1f2;
+    }
+    .btn.twitter:hover {
+      background: #1da1f2;
+      color: white;
+      transform: translateY(-2px);
+    }
+
+    footer {
+      margin-top: 30px;
+      font-size: 13px;
+      color: #9ca3af;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .card {
+      animation: fadeInUp 0.5s ease-out;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Hospital Management System</h1>
+    <p>Login with your preferred provider</p>
+
+    <a class="btn google" href="/oauth2/authorization/google">Continue with Google</a>
+    <a class="btn github" href="/oauth2/authorization/github">Continue with GitHub</a>
+    <a class="btn twitter" href="/oauth2/authorization/twitter">Continue with Twitter</a>
+
+    <footer>© <span id="year"></span> Hospital Management System</footer>
+  </div>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

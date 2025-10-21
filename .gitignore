@@ -1,0 +1,53 @@
+# Build outputs
+/target/
+
+# Compiled classes
+*.class
+
+# IDE & editor files
+/.idea/
+*.iml
+/.project
+/.classpath
+/.settings/
+/.factorypath
+/.vscode/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & misc
+*.log
+hs_err_pid*
+replay_pid*
+
+# Environment & secrets
+.env
+.env.*
+
+# Spring Boot application configs (often contain secrets)
+/src/main/resources/application.yml
+/src/main/resources/application.yaml
+/src/main/resources/application.properties
+
+# Local/override configs
+/src/main/resources/application-local.*
+/src/main/resources/*-local.*
+
+# Maven generated sources metadata (inside target normally, but just in case)
+/generated-sources/
+/generated-test-sources/
+/maven-status/
+
+# Sonar & coverage (if used)
+/.sonar/
+/sonar/
+/.scannerwork/
+/coverage/
+
+# Temporary files
+*.swp
+*.swo
+*.tmp
