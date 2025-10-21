@@ -157,22 +157,5 @@ Sample tests live in:
 ./mvnw spring-boot:run -Dspring-boot.run.profiles=dev
 ```
 
-## 🚀 Deployment
-- Package fat JAR:
-```bash
-./mvnw clean package
-java -jar target/hospitalManagementSystem-0.0.1-SNAPSHOT.jar
-```
-- Provide environment via `application.yml` or environment variables
-- Configure DB connectivity and OAuth credentials on the server/platform
-
-## 🔒 Security & Secrets
-- Real credentials must not be committed. This repo's `.gitignore` excludes `application*.yml|properties`.
-- If secrets were accidentally committed earlier, remove from Git history and rotate.
-
-## 🧾 License
-This project is for learning/demo purposes. Add a license if you plan to distribute.
-
----
-
 HMS – Helping healthcare run smoother. 🏥✨
+
